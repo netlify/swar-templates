@@ -51,6 +51,18 @@ export const Route = createRootRoute({
         content: 'summary_large_image',
       },
     ],
+    links: [
+      {
+        rel: 'icon',
+        type: 'image/svg+xml',
+        href: '/favicon.svg',
+      },
+      {
+        rel: 'icon',
+        sizes: '32x32',
+        href: '/favicon.ico',
+      },
+    ],
   }),
   shellComponent: RootDocument,
 })
