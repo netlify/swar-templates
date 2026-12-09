@@ -28,7 +28,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@netlify/vite-plugin-tanstack-start": "1.3.20",
+    "@netlify/vite-plugin-tanstack-start": "1.4.0",
     "@tailwindcss/vite": "4.3.3",
     "@types/node": "22.20.5",
     "@types/react": "19.3.0",
